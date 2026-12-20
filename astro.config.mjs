@@ -18,13 +18,6 @@ export default defineConfig({
 		},
 		{
 			provider: fontProviders.google(),
-			name: 'Fira Sans',
-			cssVariable: '--font-sans-2',
-			fallbacks: ['sans-serif'],
-			weights: ["100 900"]
-		},
-		{
-			provider: fontProviders.google(),
 			name: 'JetBrains Mono',
 			cssVariable: '--font-mono',
 			fallbacks: ['monospace'],
